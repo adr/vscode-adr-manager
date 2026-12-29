@@ -121,7 +121,7 @@ export function createShortTitle(title: string): string {
 }
 
 /**
- * Converts an string in snake case into an natural-language-like string.
+ * Converts a string in snake case into a natural-language-like string.
  *
  * Example: '0001-add-status-field' is converted to '0001 Add Status Field'
  *
@@ -132,7 +132,7 @@ export function snakeCase2naturalCase(snake: string): string {
 }
 
 /**
- * Converts an string in natural case into a snake case string.
+ * Converts a string in natural case into a snake case string.
  *
  * Can be used to generate a file name from the title of an ADR.
  *
@@ -145,7 +145,7 @@ export function naturalCase2snakeCase(natural: string): string {
 }
 
 /**
- * Converts an string in natural case into a title case string.
+ * Converts a string in natural case into a title case string.
  *
  * Example: 'Add status field' is converted to 'Add Status Field'
  *
@@ -216,7 +216,7 @@ export function matchesMadrTitleFormat(name: string) {
 }
 
 /**
- * Replaces every instance of "\\" with "/" and multiple occurences of "/" in a row with a single "/"
+ * Replaces every instance of "\\" with "/" and multiple occurrences of "/" in a row with a single "/"
  * in the specified string.
  * @param path The string to be cleaned
  */

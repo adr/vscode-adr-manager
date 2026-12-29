@@ -19,7 +19,7 @@ import { md2adr } from "./plugins/parser";
 
 export class WebPanel {
 	/**
-	 * Track the currently panel. Only allow a single panel to exist at a time.
+	 * Track the current panel. Only allow a single panel to exist at a time.
 	 */
 	public static currentPanel: WebPanel | undefined;
 

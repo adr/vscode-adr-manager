@@ -2,7 +2,7 @@
 
 This document lists several alternatives to implement a certain requirement. Each alternative is labeled with a suitability to fulfill the requirement which is determined by how usable the alternative is and how easy it is to implement the alternative in VS Code. The suitability can be 'well suited', 'moderately suited' and 'not suited'.
 
-Each implementation alternative of a requirement will be given an ID in the form AX (where X is replaced with a number)that is unique for the particular requirement. To adress specific implementation alternatives, the combination of requirement ID and alternative ID can be used, e.g., the first alternative of the first requirement would be R1A1.
+Each implementation alternative of a requirement will be given an ID in the form AX (where X is replaced with a number) that is unique for the particular requirement. To address specific implementation alternatives, the combination of requirement ID and alternative ID can be used, e.g., the first alternative of the first requirement would be R1A1.
 
 For more information about the requirements, click [here](https://docs.google.com/spreadsheets/d/1jqxMSwVLYWOTZtjuJ9Ix26yQEV8KIrDDW062dvgHv1E/edit?usp=sharing)
 
